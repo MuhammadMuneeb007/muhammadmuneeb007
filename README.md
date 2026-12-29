@@ -235,23 +235,7 @@ My long-term goal is to develop practical, transparent, and reproducible AI tool
 
 ## Connect With Me
 
-<p align="center">
-  <a href="mailto:muneebsiddique007@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/MuhammadMuneeb007">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://scholar.google.com/citations?user=X0xdltIAAAAJ&hl=en">
-    <img src="https://img.shields.io/badge/Google%20Scholar-Research-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" />
-  </a>
-  <a href="https://www.researchgate.net/profile/Muhammad-Muneeb-5">
-    <img src="https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" />
-  </a>
-  <a href="https://www.muhammadlab.com/tools">
-    <img src="https://img.shields.io/badge/MuhammadLab-Tools-blue?style=for-the-badge&logo=vercel" />
-  </a>
-</p>
+ 
 
 ---
 
