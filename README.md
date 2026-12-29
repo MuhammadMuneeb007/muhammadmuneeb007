@@ -9,21 +9,7 @@ Computational Biologist • AI Researcher • Genomics & Biomedical NLP Develope
 I build AI-assisted research tools for genomics, polygenic risk scoring, biomedical literature mining,
 variant interpretation, genotype–phenotype prediction, and scientific workflow automation.
 </p>
-
-<p align="center">
-  <a href="mailto:muneebsiddique007@gmail.com">
-    <img src="https://img.shields.io/badge/Email-muneebsiddique007%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/MuhammadMuneeb007">
-    <img src="https://img.shields.io/badge/GitHub-MuhammadMuneeb007-black?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.muhammadlab.com/tools">
-    <img src="https://img.shields.io/badge/MuhammadLab-Research%20Tools-blue?style=for-the-badge&logo=vercel" />
-  </a>
-  <a href="https://scholar.google.com/citations?user=X0xdltIAAAAJ&hl=en">
-    <img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" />
-  </a>
-</p>
+ 
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&center=true&vCenter=true&width=950&lines=AI+for+Genomics+and+Computational+Biology;Polygenic+Risk+Scores+%7C+Biomedical+NLP+%7C+Variant+Interpretation;Building+Research+Software+for+Scientific+Discovery;PhD+Candidate+in+Computational+Biology+at+The+University+of+Queensland" />
