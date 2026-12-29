@@ -19,7 +19,7 @@ variant interpretation, genotype–phenotype prediction, and scientific workflow
 
 ## About Me
 
-I am a **PhD Candidate in Computational Biology at The University of Queensland**, working at the interface of **artificial intelligence, genomics, bioinformatics, statistical genetics, biomedical NLP, and translational discovery**.
+ 
 
 My research focuses on developing reproducible computational frameworks for:
 
