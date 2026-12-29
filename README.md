@@ -80,13 +80,7 @@ AI + Genomics
 
 ## Public Platforms & Web Tools
 
-| Platform                                               | Description                                                                                                                                 |
-| ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| [MuhammadLab Tools](https://www.muhammadlab.com/tools) | Browser-based tools for research, documents, images, data processing, learning, AI, security, forensics, and genetic file-format utilities. |
-| [Muhammad Lab](https://muhammad-lab.vercel.app/)       | Educational and research technology platform covering AI, programming, cybersecurity, bioinformatics, and research workflows.               |
-| [ResearchMate](https://getresearchmate.com/)           | Research-support platform for discovering supervisors, collaborators, and academic profiles using structured search and matching workflows. |
-| [SwiftConvertor](https://www.swiftconvertor.com/)      | Web-based conversion platform for documents, images, PDFs, text, and productivity utilities.                                                |
-
+ 
 ---
 
 ## Selected Research Themes
